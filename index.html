@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#128C7E">
+<title>Your Full Name</title>
+<meta name="description" content="Read my thoughts, share them with your friends and send me a message.">
+<link rel="manifest" href="manifest.json">
+<!-- Swap the two icon URLs below with your real ones -->
+<link rel="icon" href="https://yourdomain.com/app-icon-192.png">
+<link rel="apple-touch-icon" href="https://yourdomain.com/app-icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app" id="app">
+
+  <header class="top">
+    <div class="avatar">
+      <svg class="gear" viewBox="0 0 224 224" aria-hidden="true">
+        <path d="M100.01 10.71 L104.53 0.25 L119.47 0.25 L123.99 10.71 A102 102 0 0 1 139.69 13.83 L147.86 5.90 L161.67 11.62 L161.84 23.01 A102 102 0 0 1 175.15 31.90 L185.74 27.70 L196.30 38.26 L192.10 48.85 A102 102 0 0 1 200.99 62.16 L212.38 62.33 L218.10 76.14 L210.17 84.31 A102 102 0 0 1 213.29 100.01 L223.75 104.53 L223.75 119.47 L213.29 123.99 A102 102 0 0 1 210.17 139.69 L218.10 147.86 L212.38 161.67 L200.99 161.84 A102 102 0 0 1 192.10 175.15 L196.30 185.74 L185.74 196.30 L175.15 192.10 A102 102 0 0 1 161.84 200.99 L161.67 212.38 L147.86 218.10 L139.69 210.17 A102 102 0 0 1 123.99 213.29 L119.47 223.75 L104.53 223.75 L100.01 213.29 A102 102 0 0 1 84.31 210.17 L76.14 218.10 L62.33 212.38 L62.16 200.99 A102 102 0 0 1 48.85 192.10 L38.26 196.30 L27.70 185.74 L31.90 175.15 A102 102 0 0 1 23.01 161.84 L11.62 161.67 L5.90 147.86 L13.83 139.69 A102 102 0 0 1 10.71 123.99 L0.25 119.47 L0.25 104.53 L10.71 100.01 A102 102 0 0 1 13.83 84.31 L5.90 76.14 L11.62 62.33 L23.01 62.16 A102 102 0 0 1 31.90 48.85 L27.70 38.26 L38.26 27.70 L48.85 31.90 A102 102 0 0 1 62.16 23.01 L62.33 11.62 L76.14 5.90 L84.31 13.83 A102 102 0 0 1 100.01 10.71 Z M20 112 a92 92 0 1 0 184 0 a92 92 0 1 0 -184 0Z"/>
+      </svg>
+      <!-- Swap the src below with your real circular photo URL -->
+      <img class="photo" src="https://yourdomain.com/your-photo.jpg" width="180" height="180" alt="Your Full Name">
+    </div>
+
+    <div class="name-row">
+      <h1 id="name">Your Full Name</h1>
+      <svg class="verified" viewBox="0 0 24 24" role="img" aria-label="Verified">
+        <path fill="var(--verified)" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/>
+        <path fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8.5 12.2 2.3 2.3 4.7-4.9"/>
+      </svg>
+    </div>
+    <p class="role">Your Role or Title</p>
+    <p class="bio clamp" id="bio">I am a minister, teacher and builder of digital tools for the church. For many years I have served families, students and leaders through preaching, counselling and technology. My calling is simple: to help people know God, grow in faith and reach others with the good news wherever they are.</p>
+    <button class="more light" id="bioMore" type="button" hidden>Learn more</button>
+  </header>
+
+  <section class="card" aria-label="Join my WhatsApp groups">
+    <div class="joins">
+      <!-- Swap both hrefs with your real WhatsApp group invite links -->
+      <a class="join-btn solid" href="https://chat.whatsapp.com/YOUR_GROUP_CODE_1" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2z"/><path fill="currentColor" stroke="none" d="M16.5 14.4c-.3-.2-1.7-.8-2-.9s-.5-.1-.7.2-.8.9-.9 1.1-.3.2-.6.1a6.9 6.9 0 0 1-3.4-3c-.3-.4.2-.4.7-1.3.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4.1c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+        <span>Join our group</span>
+      </a>
+      <a class="join-btn line" href="https://chat.whatsapp.com/YOUR_GROUP_CODE_2" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2z"/><path fill="currentColor" stroke="none" d="M16.5 14.4c-.3-.2-1.7-.8-2-.9s-.5-.1-.7.2-.8.9-.9 1.1-.3.2-.6.1a6.9 6.9 0 0 1-3.4-3c-.3-.4.2-.4.7-1.3.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4.1c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+        <span>Join my WhatsApp group</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="card" aria-label="Stats">
+    <div class="stats">
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+        <b id="nViews">12.4K</b>
+        <span>Views</span>
+      </div>
+      <button class="stat" id="statLikes" type="button" aria-label="Like this page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <b id="nLikes">3.2K</b>
+        <span>Likes</span>
+      </button>
+      <button class="stat" id="statReviews" type="button" aria-label="Write a review">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <b id="nReviews">480</b>
+        <span>Reviews</span>
+      </button>
+    </div>
+    <p class="stats-hint">Tap Likes to like this page. Tap Reviews to write a review.</p>
+  </section>
+
+  <section class="card" aria-label="My thoughts">
+    <h2>My thoughts</h2>
+    <div class="thought clamp" id="thought">
+      <p>Every great journey begins with a single decision to show up. When I started building tools for my community, I had no big budget, no large team and no guarantee that anyone would care. What I did have was a clear reason. I wanted to make it easier for ordinary people to learn, connect and grow, using nothing more than the phone already in their pocket.</p>
+      <p>Along the way I learned three lessons I want to share with you. First, simple wins. A tool that does one thing well will always beat a tool that tries to do everything. People do not want complexity, they want results they can feel in the first minute.</p>
+      <p>Second, consistency beats intensity. Small steps taken every day will carry you further than a loud burst of effort that fades by the end of the week. Show up, serve well, and let the results speak for you.</p>
+      <p>Third, community is the real engine. Every person who joins brings new ideas, new energy and new encouragement. When you invite a friend, you are not just growing a number, you are opening a door for someone to belong, to be heard and to be helped.</p>
+      <p>That is why I built this page. If these words speak to you, please do not keep them to yourself. Share them with the people you care about. A single message can reach someone who needs to hear it today.</p>
+      <p>Thank you for being part of this journey. I read every message and I am grateful for every one of you. Together we can reach further than any one of us could alone. Keep learning, keep serving and keep inviting others to walk with us. The best is still ahead, and I am glad you are here.</p>
+    </div>
+    <button class="more" id="more" type="button" hidden>Learn more</button>
+    <div class="foot">
+      <button class="btn-share" id="btnShare" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+        <span>Share</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="card" aria-label="Reviews">
+    <h2>What readers say</h2>
+    <div id="revList"></div>
+    <div class="foot">
+      <button class="btn-share line" id="btnWrite" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+        <span>Write a review</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="card" aria-label="Get in touch">
+    <h2>Get in touch</h2>
+    <div class="contacts">
+      <!-- Swap each href with your real details -->
+      <a class="ico mail" href="mailto:you@yourdomain.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg>
+      </a>
+      <a class="ico wa" href="https://wa.me/15551234567" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2z"/><path fill="currentColor" stroke="none" d="M16.5 14.4c-.3-.2-1.7-.8-2-.9s-.5-.1-.7.2-.8.9-.9 1.1-.3.2-.6.1a6.9 6.9 0 0 1-3.4-3c-.3-.4.2-.4.7-1.3.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4.1c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+      </a>
+      <a class="ico tel" href="tel:+15551234567" aria-label="Phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a class="ico fb" href="https://facebook.com/yourpage" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.7V13h2.7v8h3.1z"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <section class="card" aria-label="Send a message">
+    <h2>Send me a message</h2>
+    <div class="form">
+      <p class="lockmsg" id="cLock" hidden></p>
+
+      <div class="field">
+        <label for="cName">Your name</label>
+        <input class="in" id="cName" type="text" maxlength="60" autocomplete="name" placeholder="Full name">
+      </div>
+
+      <div class="field">
+        <span class="lab" id="genderLab">Gender</span>
+        <div class="seg" role="radiogroup" aria-labelledby="genderLab">
+          <label class="radio"><input type="radio" name="gender" value="Male"><span>Male</span></label>
+          <label class="radio"><input type="radio" name="gender" value="Female"><span>Female</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="cPurpose">Purpose</label>
+        <div class="sel">
+          <select class="in" id="cPurpose">
+            <option value="" disabled selected>Choose a purpose</option>
+            <option>Prayer</option>
+            <option>Counselling</option>
+            <option>To lecture</option>
+            <option>To preach</option>
+            <option>Support ministry</option>
+            <option>Testimony</option>
+            <option>Other</option>
+          </select>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="cPrefer">Preferred contact</label>
+        <div class="sel">
+          <select class="in" id="cPrefer">
+            <option value="" disabled selected>Choose how I reach you</option>
+            <option>Email</option>
+            <option>WhatsApp</option>
+            <option>SMS</option>
+          </select>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="cDetail" id="detailLab">Your email or phone number</label>
+        <input class="in" id="cDetail" type="text" maxlength="80" autocomplete="off" placeholder="Choose a preferred contact first">
+      </div>
+
+      <div class="field">
+        <label for="cMessage">Your message</label>
+        <textarea class="in" id="cMessage" maxlength="500" placeholder="Write your message here"></textarea>
+        <div class="count" id="cCount">0 / 500</div>
+      </div>
+
+      <button class="btn-share" id="cSend" type="button"><span>Send message</span></button>
+    </div>
+  </section>
+
+  <!-- Terms and privacy: keep this as the very last item -->
+  <section class="card legal" aria-label="Legal">
+    <button id="btnTerms" type="button">Terms of Use</button>
+    <button id="btnPrivacy" type="button">Privacy Policy</button>
+  </section>
+
+</div>
+
+<!-- Review screen: opens only when a visitor taps Reviews or Write a review -->
+<div class="sheet" id="review" role="dialog" aria-modal="true" aria-label="Write a review">
+  <div class="stop"><h2>Write a review</h2></div>
+  <div class="sbody">
+    <p class="rlabel">How many stars?</p>
+    <div class="stars" id="stars" role="radiogroup" aria-label="Star rating"></div>
+    <p class="rlabel">Your review</p>
+    <textarea class="in" id="reviewText" maxlength="400" placeholder="Share your thoughts, at least 5 characters"></textarea>
+    <div class="count" id="count">0 / 400</div>
+  </div>
+  <div class="sfoot">
+    <button class="btn-share" id="reviewSend" type="button"><span>Send review</span></button>
+    <button class="btn-share line" id="reviewCancel" type="button"><span>Cancel</span></button>
+  </div>
+</div>
+
+<!-- Terms and privacy screen -->
+<div class="sheet" id="legal" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+  <div class="stop"><h2 id="legalTitle">Terms of Use</h2></div>
+  <div class="sbody" id="legalBody"></div>
+  <div class="sfoot">
+    <button class="btn-share" id="legalClose" type="button"><span>Close</span></button>
+  </div>
+</div>
+
+<!-- Centered sending and success screen -->
+<div id="notice" role="alertdialog" aria-live="polite">
+  <div class="nbox">
+    <i class="spin" id="nSpin"></i>
+    <svg class="okmark" id="nOk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="10"/><polyline points="8 12.5 11 15.5 16 9.5"/></svg>
+    <p id="nText">Sending your message</p>
+    <button class="btn-share" id="nClose" type="button" hidden><span>Close</span></button>
+  </div>
+</div>
+
+<!-- Occasional invite banner: scrolls in, then vanishes. Tapping it opens the share sheet. -->
+<button id="parade" type="button" aria-label="Invite your friends">
+  <span class="txt" id="paradeTxt">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+    <span>Invite your friends to read this. Tap here to share.</span>
+  </span>
+</button>
+
+<div id="toast" role="status" aria-live="polite"><span id="toastText"></span></div>
+
+<template id="tplTerms">
+  <p>Last updated: December 2026. By using this page you agree to these terms. If you do not agree, please do not use it.</p>
+  <h3>1. About this page</h3>
+  <p>This is a personal ministry page. It shares written thoughts, lets visitors like the page, write a review and send a message to the page owner.</p>
+  <h3>2. Spiritual content, not professional advice</h3>
+  <p>Everything shared here is for encouragement and teaching. It is not medical, legal, financial or mental health advice. In an emergency, contact your local emergency services or a qualified professional.</p>
+  <h3>3. Reviews</h3>
+  <p>You may send one review every 24 hours. Reviews must be honest and respectful. Do not post insults, hate, advertising, links or other people's private details. Reviews may be held for approval, edited for length, hidden or deleted. The page owner may reply to a review, and your review and the reply may be shown publicly without your name.</p>
+  <h3>4. Messages</h3>
+  <p>You may send one message every 24 hours through the contact form. Give true contact details, because the owner can only reply through the method you choose. A message does not create any duty to reply, and a reply is not guaranteed.</p>
+  <h3>5. Acceptable use</h3>
+  <p>Do not misuse the page. This includes spam, automated requests, trying to break or overload it, impersonating others, or sending unlawful content. Devices that misuse the page may be blocked.</p>
+  <h3>6. Ownership</h3>
+  <p>The thoughts, design and code on this page belong to the page owner. You may share the page link and the shared preview text. Please do not copy the content as your own.</p>
+  <h3>7. No guarantees</h3>
+  <p>The page is provided as it is. It may be unavailable at times, and numbers such as views, likes and reviews are shown for information only. To the extent the law allows, the owner is not responsible for loss that comes from using the page.</p>
+  <h3>8. Changes</h3>
+  <p>These terms may change. Using the page after a change means you accept the new terms.</p>
+</template>
+
+<template id="tplPrivacy">
+  <p>Last updated: December 2026. This explains what this page collects and why. We keep it as small as possible.</p>
+  <h3>1. What we collect</h3>
+  <p>Anonymous device code: a random code is created and stored on your device. It is used to count a view once a day, allow one like, and enforce the 24 hour limits. On our server it is stored only in a scrambled (hashed) form.</p>
+  <p>Reviews: your star rating and the text you write. No name is collected.</p>
+  <p>Contact form: your name, gender, purpose, preferred contact method, your email or phone number and your message.</p>
+  <h3>2. How we use it</h3>
+  <p>Reviews are used to show feedback and the review count. Contact form details are sent to the page owner by email and stored in a private spreadsheet so that the owner can reply to you through the method you chose. We do not sell your information and we do not show advertising.</p>
+  <h3>3. What we do not do</h3>
+  <p>This page does not use advertising trackers, social media tracking pixels or tracking cookies. It does not ask for your location, contacts or photos.</p>
+  <h3>4. Storage on your device</h3>
+  <p>The page stores your device code, your like, and the time of your last review and message on your device, so that limits work and the page can load offline. You can clear this in your browser settings.</p>
+  <h3>5. Services that help run this page</h3>
+  <p>The page is hosted on GitHub Pages. Reviews, messages and counts are processed and stored with Google services (Google Apps Script, Google Sheets and Gmail). These providers handle data under their own privacy policies.</p>
+  <h3>6. How long we keep it</h3>
+  <p>Reviews stay until the owner removes them. Messages stay until the owner deletes them. Counts are kept as totals.</p>
+  <h3>7. Your choices</h3>
+  <p>You may ask to have your review or message removed by contacting the owner using the contact options on this page. Please do not put sensitive information such as passwords or bank details in a review or message.</p>
+  <h3>8. Children</h3>
+  <p>This page is not meant for children under 13, and we do not knowingly collect their information. A parent or guardian who believes a child sent information may contact the owner to have it removed.</p>
+  <h3>9. Changes</h3>
+  <p>We may update this policy. The date at the top shows the latest version.</p>
+</template>
+
+<script src="api.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
