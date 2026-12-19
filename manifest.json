@@ -1,0 +1,31 @@
+{
+  "name": "Connect",
+  "short_name": "Connect",
+  "description": "Read reflections, share them with friends and family, and send a message.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E6EEEA",
+  "theme_color": "#128C7E",
+  "icons": [
+    {
+      "src": "https://yourdomain.com/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://yourdomain.com/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://yourdomain.com/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
