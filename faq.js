@@ -4,6 +4,18 @@
 
   var ITEMS = [
     {
+      q: "What is Connect and what is its use case?",
+      a: "Connect is a free, distraction-free web app for faith, inspiration and community. Read reflections that inspire and empower, like and share them, write a review, join our WhatsApp group, send a message for prayer or counselling, and support the mission. What you gain: encouragement and wisdom for daily life, a caring community, and a direct line to the man of God, all free, with no subscriptions and no advertisements."
+    },
+    {
+      q: "Who developed and built Connect?",
+      a: "Connect was designed and built by Chris Johnson, PhD, a developer of free web applications for education, community, productivity and engagement."
+    },
+    {
+      q: "How do you use Connect?",
+      a: "Read the reflections and tap Learn more to open one fully. Tap the heart to like it and Share to send it to family and friends. Use Write a review, the Contact Form and Join our group to take part. To keep Connect on your phone, open your browser menu and choose Install app or Add to Home screen."
+    },
+    {
       q: "Do I have to pay to use Connect?",
       a: "No. Connect is free to use, with no paywalls and no advertisements. Support is entirely voluntary and, once given, is non-refundable."
     },
