@@ -1,5 +1,5 @@
 /* sw.js: keeps the page working offline. Backend requests are never cached. */
-var CACHE = "connect-v5";
+var CACHE = "connect-v6";
 var SHELL = ["./", "index.html", "styles.css", "app.js", "api.js", "qrcode.js", "faq.js", "support.js", "manifest.json"];
 
 self.addEventListener("install", function (e) {
