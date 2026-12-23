@@ -13,7 +13,8 @@
     accountName: "Your Account Name",
     accountNumber: "0123456789",
     whatsapp: "https://wa.me/15551234567",
-    proofMessage: "Hello, I have supported Connect. Here is my proof of support."
+    proofMessage: "Hello, I have supported Connect. Here is my proof of support.",
+    helpMessage: "Hello, I could not scan the QR code and need one-on-one help to support Connect."
   };
 
   var NAIRA = "\u20A6";
@@ -79,6 +80,16 @@
     return e;
   }
 
+  /* every category has its own Support button; all of them open the same QR screen */
+  function supportBtn(label) {
+    var b = el("button", "btn-share");
+    b.type = "button";
+    b.insertAdjacentHTML("beforeend", HEART);
+    b.appendChild(el("span", "", "Support"));
+    b.addEventListener("click", function () { openScan(label); });
+    return b;
+  }
+
   function tierCard(t) {
     var card = el("div", t.popular ? "tier pop" : "tier");
     var head = el("div", "tier-head");
@@ -96,6 +107,7 @@
       ul.appendChild(li);
     });
     card.appendChild(ul);
+    card.appendChild(supportBtn(t.name));
     return card;
   }
 
@@ -105,6 +117,7 @@
     head.appendChild(el("span", "tier-no", "5"));
     head.appendChild(el("p", "tier-one", ONE_TIME));
     card.appendChild(head);
+    card.appendChild(supportBtn("One-time support"));
     return card;
   }
 
@@ -123,12 +136,7 @@
     box.appendChild(el("p", "", ANON));
     box.appendChild(el("p", "", THANKS));
 
-    var go = el("button", "btn-share");
-    go.type = "button";
-    go.insertAdjacentHTML("beforeend", HEART);
-    go.appendChild(el("span", "", "Support"));
-    go.addEventListener("click", openScan);
-    box.appendChild(go);
+    box.appendChild(supportBtn(""));
     built = true;
   }
 
@@ -138,21 +146,27 @@
     $("support").classList.add("on");
   }
 
-  function proofLink() {
+  /* WhatsApp link with a message already typed in */
+  function waLink(text) {
     var base = SUPPORT.whatsapp;
-    return base + (base.indexOf("?") === -1 ? "?" : "&") + "text=" + encodeURIComponent(SUPPORT.proofMessage);
+    return base + (base.indexOf("?") === -1 ? "?" : "&") + "text=" + encodeURIComponent(text);
+  }
+
+  /* the proof message names the category the supporter chose */
+  function proofText(label) {
+    return label ? "Hello, I have supported Connect (" + label + "). Here is my proof of support." : SUPPORT.proofMessage;
   }
 
   /* the QR code is made only when the screen opens, and cleared when it closes */
-  function openScan() {
+  function openScan(label) {
     var payload = [
       "Bank: " + SUPPORT.bankName,
       "Account name: " + SUPPORT.accountName,
       "Account number: " + SUPPORT.accountNumber
     ].join("\n");
     $("qrBox").innerHTML = window.QR.svg(payload, "QR code. Scan it with your phone to get the support details.");
-    $("helpLink").href = SUPPORT.whatsapp;
-    $("proofLink").href = proofLink();
+    $("oneLink").href = waLink(SUPPORT.helpMessage);
+    $("proofLink").href = waLink(proofText(label));
     $("scanBody").scrollTop = 0;
     $("scan").classList.add("on");
   }
